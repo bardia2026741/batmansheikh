@@ -1,0 +1,32 @@
+body{
+    margin:0;
+    height:100vh;
+    background:url("batman.jpg") center center/cover no-repeat;
+    overflow:hidden;
+    font-family:Arial, sans-serif;
+}
+
+.overlay{
+    position:relative;
+    width:100%;
+    height:100vh;
+}
+
+.love{
+    position:absolute;
+    bottom:40px;
+    left:50%;
+    transform:translateX(-50%);
+    
+    font-size:32px;
+    font-style:italic;
+    color:white;
+
+    text-shadow:
+        0 0 10px rgba(255,255,255,0.8),
+        0 0 20px rgba(255,255,255,0.5);
+
+    background:rgba(0,0,0,0.45);
+    padding:10px 25px;
+    border-radius:12px;
+}
